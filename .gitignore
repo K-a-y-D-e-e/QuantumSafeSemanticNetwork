@@ -32,3 +32,6 @@ Thumbs.db
 
 # Pytest cache
 .pytest_cache/
+
+# JIGSAWS dataset: do not redistribute
+data/

@@ -29,14 +29,14 @@ The parts are built and evaluated separately; this is not a single deployable en
 | `network/` | Event-driven Python network simulator and scenario generators |
 | `evaluation/` | Latency, metrics and PQC overhead models |
 | `dashboard/` | React + Vite dashboard for exploring results |
-| `data/` | JIGSAWS data, stored with Git LFS |
+| `data/` | Not included: put your own copy of JIGSAWS here |
 
 ## Setup
 
 ```bash
-git lfs install
 git clone https://github.com/K-a-y-D-e-e/QuantumSafeSemanticNetwork.git
 cd QuantumSafeSemanticNetwork
+# then copy JIGSAWS into data/ (see Dataset below)
 python -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -90,6 +90,6 @@ What this shows:
 
 ## Dataset
 
-This project uses the JHU-ISI Gesture and Skill Assessment Working Set (JIGSAWS). Get it from its official source and follow its terms of use.
+This project uses the JHU-ISI Gesture and Skill Assessment Working Set (JIGSAWS). It is not included in this repository: request it from its official source, follow its terms of use, and place it in `data/`.
 
 > Gao et al., "JHU-ISI Gesture and Skill Assessment Working Set (JIGSAWS): A Surgical Activity Dataset for Human Motion Modeling," M2CAI Workshop, 2014.
