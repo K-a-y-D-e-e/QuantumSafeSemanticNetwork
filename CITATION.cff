@@ -6,8 +6,8 @@ version: 1.0.0
 license: MIT
 repository-code: "https://github.com/K-a-y-D-e-e/QuantumSafeSemanticNetwork"
 authors:
-  - alias: "K-a-y-D-e-e"
+  - family-names: "Sarkar"
+    given-names: "Karmadeept"
   - family-names: "Redde"
     given-names: "Rithikaa"
-  - family-names: "Jobi"
-    given-names: "Ron Mathew"
+  - given-names: "Ron"
