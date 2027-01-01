@@ -4,7 +4,7 @@ from typing import Optional, Union
 from stable_baselines3 import PPO
 
 
-DEFAULT_PPO_CHECKPOINT = "rl/checkpoints/ppo_semantic_agent"
+DEFAULT_PPO_CHECKPOINT = "checkpoints/ppo_semantic_agent"
 
 
 class RLAgent:

@@ -16,10 +16,10 @@ This script has two modes:
    ──────────────────
    Runs the number of episodes defined in configs/rl_config.yaml (default 500).
    Saves:
-       rl/logs/training_log.csv          — per-episode metrics
-       rl/checkpoints/dqn_ep<N>.pt      — periodic checkpoints
-       rl/checkpoints/dqn_best.pt        — best episode reward
-       rl/checkpoints/dqn_final.pt       — final model
+       results/logs/training_log.csv          — per-episode metrics
+       checkpoints/dqn_ep<N>.pt      — periodic checkpoints
+       checkpoints/dqn_best.pt        — best episode reward
+       checkpoints/dqn_final.pt       — final model
 
    Usage:
        python rl/train.py
@@ -141,8 +141,8 @@ def run_training(config: dict, smoke: bool = False) -> tuple:
     )
 
     # ── Output directories ────────────────────────────────────────────
-    checkpoint_dir    = Path(config.get("checkpoint_dir", "rl/checkpoints"))
-    log_dir           = Path(config.get("log_dir", "rl/logs"))
+    checkpoint_dir    = Path(config.get("checkpoint_dir", "checkpoints"))
+    log_dir           = Path(config.get("log_dir", "results/logs"))
     checkpoint_interval = config.get("checkpoint_interval", 100)
 
     if not smoke:

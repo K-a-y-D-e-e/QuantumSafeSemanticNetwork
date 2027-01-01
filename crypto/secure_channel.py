@@ -1,6 +1,6 @@
-from ml_kem import MLKEM
-from ml_dsa import MLDSA
-from aes_gcm import AESGCMCipher
+from crypto.ml_kem import MLKEM
+from crypto.ml_dsa import MLDSA
+from crypto.aes_gcm import AESGCMCipher
 
 
 class SecureChannel:

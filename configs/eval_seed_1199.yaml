@@ -5,7 +5,7 @@
 # Usage:
 #   python rl/train.py                        # full training run
 #   python rl/train.py --smoke                # 10-episode smoke test
-#   python rl/evaluate.py --model rl/checkpoints/dqn_best.pt
+#   python rl/evaluate.py --model checkpoints/dqn_best.pt
 # ─────────────────────────────────────────────────────────────────────────────
 
 # ─────────────────────────────────────────────
@@ -84,7 +84,7 @@ eval:
 # ─────────────────────────────────────────────
 # Logging / Checkpointing
 # ─────────────────────────────────────────────
-checkpoint_dir: rl/checkpoints
-log_dir: rl/logs
-results_dir: rl/results
+checkpoint_dir: checkpoints
+log_dir: results/logs
+results_dir: results
 checkpoint_interval: 100    # save checkpoint every N episodes

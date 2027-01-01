@@ -5,11 +5,11 @@ Compares Random, Priority, EDF, DQN, and DQN-hybrid scheduling policies
 on identical workloads per episode.
 
 Outputs:
-    rl/results/comparison_results.csv
-    rl/results/comparison_results.json
+    results/comparison_results.csv
+    results/comparison_results.json
 
 Run from the project root:
-    python rl/evaluate.py --model rl/checkpoints/dqn_best.pt --episodes 100
+    python rl/evaluate.py --model checkpoints/dqn_best.pt --episodes 100
 """
 
 import argparse
@@ -37,7 +37,7 @@ from rl.environment import NetworkSchedulingEnv, OBS_DIM, MAX_QUEUE  # noqa: E40
 from rl.dqn_agent import DQNAgent  # noqa: E402
 
 DEFAULT_CONFIG = "configs/rl_config.yaml"
-DEFAULT_MODEL = "rl/checkpoints/dqn_best.pt"
+DEFAULT_MODEL = "checkpoints/dqn_best.pt"
 
 
 def load_config(path: str) -> dict:
@@ -303,7 +303,7 @@ def evaluate(
             row += f"{final[name][key]:{name_width}.4f}"
         print(row)
 
-    results_dir = Path(config.get("results_dir", "rl/results"))
+    results_dir = Path(config.get("results_dir", "results"))
     results_dir.mkdir(parents=True, exist_ok=True)
 
     csv_path = results_dir / "comparison_results.csv"

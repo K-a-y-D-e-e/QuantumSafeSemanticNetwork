@@ -8,7 +8,7 @@ from pathlib import Path
 import pandas as pd
 import pytest
 
-RUN_DIR = Path("rl/results/ai_vs_baseline")
+RUN_DIR = Path("results/ai_vs_baseline")
 PLOTS_DIR = RUN_DIR / "plots"
 
 

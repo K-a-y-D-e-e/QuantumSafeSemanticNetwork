@@ -11,8 +11,8 @@ from semantic.encoder import SemanticEncoder
 from semantic.decoder import SemanticDecoder
 
 
-DEFAULT_ENCODER_PATH = "semantic_encoder.pth"
-DEFAULT_DECODER_PATH = "semantic_decoder.pth"
+DEFAULT_ENCODER_PATH = "checkpoints/semantic_encoder.pth"
+DEFAULT_DECODER_PATH = "checkpoints/semantic_decoder.pth"
 DEFAULT_INPUT_DIM = 76
 DEFAULT_LATENT_DIM = 16
 DEFAULT_HIDDEN_DIM = 128
