@@ -2,8 +2,8 @@
 Plotting script for RL training curves and scheduler comparison results.
 
 Generates:
-    1. rl/results/training_curves.png  -- Reward, Latency, Misses vs Episode
-    2. rl/results/comparison_chart.png -- Bar chart comparing Random/Priority/EDF/DQN
+    1. results/training_curves.png  -- Reward, Latency, Misses vs Episode
+    2. results/comparison_chart.png -- Bar chart comparing Random/Priority/EDF/DQN
 """
 
 import csv
@@ -137,13 +137,13 @@ def plot_comparison(results_csv_path: str, output_image_path: str) -> None:
 
 
 def main():
-    log_csv = "rl/logs/training_log.csv"
-    curves_png = "rl/results/training_curves.png"
+    log_csv = "results/logs/training_log.csv"
+    curves_png = "results/training_curves.png"
     if Path(log_csv).exists():
         plot_training_curves(log_csv, curves_png)
 
-    res_csv = "rl/results/comparison_results.csv"
-    comp_png = "rl/results/comparison_chart.png"
+    res_csv = "results/comparison_results.csv"
+    comp_png = "results/comparison_chart.png"
     if Path(res_csv).exists():
         plot_comparison(res_csv, comp_png)
 

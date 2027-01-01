@@ -358,7 +358,7 @@ class DQNAgent:
 
         Parameters
         ----------
-        path : str  — file path (e.g. 'rl/checkpoints/dqn_best.pt')
+        path : str  — file path (e.g. 'checkpoints/dqn_best.pt')
         """
         torch.save(
             {

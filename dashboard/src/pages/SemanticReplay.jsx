@@ -169,7 +169,7 @@ export default function SemanticReplay() {
       <div className="panel" style={{ marginTop: 14 }}>
         <h2>Integration work</h2>
         <ul className="muted">
-          <li>Load <span className="mono">rl/checkpoints/ppo_semantic_agent.zip</span> for true policy actions.</li>
+          <li>Load <span className="mono">checkpoints/ppo_semantic_agent.zip</span> for true policy actions.</li>
           <li>
             Reconstruction-reward path needs encoder/decoder weights and real JIGSAWS sequences.
           </li>
