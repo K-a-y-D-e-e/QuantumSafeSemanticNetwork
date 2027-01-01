@@ -114,3 +114,7 @@ This project uses the JHU-ISI Gesture and Skill Assessment Working Set (JIGSAWS)
 ## Citation
 
 Citation metadata is in [`CITATION.cff`](CITATION.cff).
+
+## License
+
+Released under the [MIT License](LICENSE). It does not cover the JIGSAWS dataset, which has its own terms of use.
